@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		22328BD2300FE39B002BD28E /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 22328BD1300FE39B002BD28E /* FirebaseCore */; };
 		22328BD4300FE39B002BD28E /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 22328BD3300FE39B002BD28E /* FirebaseFirestore */; };
+		22E088B83040BC6300ECA91F /* Crochet_TrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22E088B73040BC6300ECA91F /* Crochet_TrackerApp.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -29,6 +30,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		22E088B73040BC6300ECA91F /* Crochet_TrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Crochet_TrackerApp.swift; sourceTree = "<group>"; };
 		22F1D26A2FDF59AD007EC6AC /* Crochet Tracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Crochet Tracker.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		22F1D2772FDF59AF007EC6AC /* Crochet TrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Crochet TrackerTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		22F1D2812FDF59AF007EC6AC /* Crochet TrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Crochet TrackerUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -82,6 +84,7 @@
 		22F1D2612FDF59AD007EC6AC = {
 			isa = PBXGroup;
 			children = (
+				22E088B73040BC6300ECA91F /* Crochet_TrackerApp.swift */,
 				22F1D26C2FDF59AD007EC6AC /* Crochet Tracker */,
 				22F1D27A2FDF59AF007EC6AC /* Crochet TrackerTests */,
 				22F1D2842FDF59AF007EC6AC /* Crochet TrackerUITests */,
@@ -248,6 +251,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				22E088B83040BC6300ECA91F /* Crochet_TrackerApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
