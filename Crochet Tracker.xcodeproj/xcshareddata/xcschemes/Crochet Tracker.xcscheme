@@ -77,7 +77,7 @@
       </BuildableProductRunnable>
       <CommandLineArguments>
          <CommandLineArgument
-            argument = "--resetWelcome"
+            argument = "-resetWelcome"
             isEnabled = "YES">
          </CommandLineArgument>
       </CommandLineArguments>
